@@ -1,0 +1,22 @@
+.progress-container{
+    width: 90%;
+    height: 25px;
+    background-color: rgb(206, 219, 224);
+    border-radius: 20px;
+    border: 2px solid black;
+    position: relative;
+    left: 4%;
+}
+.progress-bar {
+    background-color: blueviolet;
+    height: 100%;
+    border-radius: 20px;
+    animation: animate_progress 3s;
+
+}
+@keyframes animate_progress {
+    0% {width: 0%}
+    90% {width: 95%}
+    95% {width: 75%}
+    100% {width: 100%}
+}

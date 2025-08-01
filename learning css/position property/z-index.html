@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+    <style>
+.container{
+    position: relative;
+}
+.box1, .box2{
+   position: absolute;
+   border: 3px solid black;
+   width: 100px;
+   height: 100px;
+   text-align: center;
+   font-size: 25px;
+}
+.box1{
+    background-color: aqua;
+    left: 20px;
+    top: 60px;
+    z-index: 2;
+}
+.box2{
+    background-color: red;
+    left: 60px;
+    top: 20px;
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">z-index1</div>
+        <div class="box2">z-index2</div>
+    </div>
+</body>
+</html>
